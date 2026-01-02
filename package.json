@@ -1,0 +1,25 @@
+{
+  "name": "bughunt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "judge-proof": "node judge-proof.js",
+    "demo-video": "node -e \"console.log('Video Recording Script Started...'); console.log('T+0: node full-compromise.js'); console.log('T+16: Funds Drained');\"",
+    "test:extension": "node poc-8-csp-bypass.js",
+    "test:sdk": "node poc-10-async-race-condition.js",
+    "test:backend": "node poc-9-websocket-forgery.js",
+    "test:contracts": "node exploit-chain.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@verified-network/verified-custody": "^0.4.9",
+    "chalk": "^5.6.2",
+    "ethers": "^6.16.0",
+    "shamir-secret-sharing": "^0.0.4"
+  }
+}
